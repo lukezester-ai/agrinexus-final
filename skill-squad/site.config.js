@@ -5,5 +5,5 @@ window.SKILL_SQUAD_CONFIG = {
   contactEmail: "lukezester@gmail.com",
   productUrl: "",
   supabaseUrl: "https://ebheqenmcphbwqbpopov.supabase.co",
-  supabaseAnonKey: ""
+  supabaseAnonKey: "sb_publishable_xJJXjcKsAFTBhGG3i7G_sQ_45TxP1KM"
 };
